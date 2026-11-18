@@ -1,0 +1,19 @@
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_d2feaf04cdfa9d::t_415d31eb2b78a6 24,386,388-389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "83f66bf05cc2146439644fb88eaa6f820f0a681c",
+  "prompts": {},
+  "sessions": {
+    "s_d2feaf04cdfa9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b53330cd-0a40-49bb-8f62-966e5ba563ad",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
