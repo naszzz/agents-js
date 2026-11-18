@@ -1,0 +1,35 @@
+.changeset/quiet-prism-realtime.md
+  s_d2feaf04cdfa9d::t_7ee4a5125ca418 5-12
+plugins/rime/README.md
+  s_d2feaf04cdfa9d::t_72467f1cd018a0 53,130-131,134-148,259-260
+plugins/rime/etc/agents-plugin-rime.api.md
+  s_d2feaf04cdfa9d::t_b9ef9cafcfeac3 170
+plugins/rime/src/options.test.ts
+  s_d2feaf04cdfa9d::t_b2b514cc6e919a 5-11,214-233
+plugins/rime/src/options.ts
+  s_d2feaf04cdfa9d::t_d41ff9873d2c9d 134-138,141-148
+plugins/rime/src/realtime/index.ts
+  s_d2feaf04cdfa9d::t_ba6d038a011dd7 10
+plugins/rime/src/realtime/progress.test.ts
+  s_d2feaf04cdfa9d::t_48b9523c6b2e84 309,493,508
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_d2feaf04cdfa9d::t_a9bfa70d5663b0 5,12,43-53,62-63,75-81,86,89,126,143,184-188,384-385,493-509,896,945,951,961-964,974-978,1147-1150,1503,1517
+plugins/rime/src/realtime/realtime_model.ts
+  s_d2feaf04cdfa9d::t_45a048ae15f2cd 227,240-241,625,698-702,710,733,816,1045,1289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b614529bebbb6d459306b573f6b0beb2727dd160",
+  "prompts": {},
+  "sessions": {
+    "s_d2feaf04cdfa9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b53330cd-0a40-49bb-8f62-966e5ba563ad",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
