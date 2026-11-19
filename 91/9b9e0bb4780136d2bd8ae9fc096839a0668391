@@ -1,0 +1,27 @@
+.changeset/quiet-prism-realtime.md
+  s_d2feaf04cdfa9d::t_bc7ba2c5c66efc 5-19
+plugins/rime/README.md
+  s_d2feaf04cdfa9d::t_260bcc557508b1 129-130,132-133,259-261
+plugins/rime/src/options.test.ts
+  s_d2feaf04cdfa9d::t_f978b0ac0048c6 203,206-209,219
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_d2feaf04cdfa9d::t_2c04d142a1d82d 505
+plugins/rime/src/websocket.test.ts
+  s_d2feaf04cdfa9d::t_c6a4f8464a1668 199,208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "919b9e0bb4780136d2bd8ae9fc096839a0668391",
+  "prompts": {},
+  "sessions": {
+    "s_d2feaf04cdfa9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b53330cd-0a40-49bb-8f62-966e5ba563ad",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
