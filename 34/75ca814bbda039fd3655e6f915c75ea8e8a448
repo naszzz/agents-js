@@ -1,0 +1,25 @@
+plugins/rime/README.md
+  s_d2feaf04cdfa9d::t_87e3617bab57d6 127-130
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_d2feaf04cdfa9d::t_21aae6dbbbe0bf 17,484,489-520,2303-2317
+plugins/rime/src/realtime/realtime_model.ts
+  s_d2feaf04cdfa9d::t_1dc55083091ccb 1043-1044,1096-1100
+plugins/rime/src/realtime/streams.ts
+  s_d2feaf04cdfa9d::t_2739d706d22718 7-10,18,30,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3475ca814bbda039fd3655e6f915c75ea8e8a448",
+  "prompts": {},
+  "sessions": {
+    "s_d2feaf04cdfa9d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b53330cd-0a40-49bb-8f62-966e5ba563ad",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
