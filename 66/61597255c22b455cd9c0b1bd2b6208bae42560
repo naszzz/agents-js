@@ -1,0 +1,35 @@
+plugins/rime/README.md
+  s_9f6bd734808437::t_2b68d201d8006d 265-267
+plugins/rime/src/options.test.ts
+  s_9f6bd734808437::t_f7893d0ca2720f 218,221-228,232
+plugins/rime/src/options.ts
+  s_9f6bd734808437::t_e5d9b80769ed8b 134,144-146,150-155,199-202,295,311
+plugins/rime/src/realtime/history.ts
+  s_9f6bd734808437::t_4bb29f09bfea05 13-14,18,21
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_9f6bd734808437::t_57ac530e06cdb1 12,1102-1113
+plugins/rime/src/stream.ts
+  s_9f6bd734808437::t_1b4cb8af244cfe 225-228
+plugins/rime/src/websocket.test.ts
+  s_9f6bd734808437::t_ec8819bdd8cccf 212-225
+plugins/rime/src/stt.test.ts
+  s_9f6bd734808437::t_bddf370f8e5fe0 276-277,314-317,346-442
+plugins/rime/src/stt.ts
+  s_9f6bd734808437::t_d2e9cbf2638d37 8,31-34,59-60,327-330,406,420-421,424,446-451,457-458,468-472,573-574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6661597255c22b455cd9c0b1bd2b6208bae42560",
+  "prompts": {},
+  "sessions": {
+    "s_9f6bd734808437": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23317eca-12ee-485a-8b1e-c9cd58b4d3c4",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
