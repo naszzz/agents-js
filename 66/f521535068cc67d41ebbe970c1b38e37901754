@@ -1,0 +1,35 @@
+.changeset/quiet-prism-realtime.md
+  s_9f6bd734808437::t_fc3ffd28dc5ff2 5-7,20
+plugins/rime/README.md
+  s_9f6bd734808437::t_b2c34993ba2629 18-32,36
+plugins/rime/package.json
+  s_9f6bd734808437::t_e56236a621bd66 43,56-62
+plugins/rime/src/sdk.test.ts
+  s_9f6bd734808437::t_f3a49b56dc03a2 1-26
+plugins/rime/src/stt.ts
+  s_9f6bd734808437::t_dd20af30ebc3b1 21,85
+pnpm-lock.yaml
+  s_9f6bd734808437::t_17c65de41c0589 1368-1370
+plugins/rime/src/realtime/realtime_model.ts
+  s_9f6bd734808437::t_5dfd0756248b7c 15,309,407
+plugins/rime/src/realtime/sdk_load.test.ts
+  s_9f6bd734808437::t_8f3d864e80a0c0 1-38
+plugins/rime/src/sdk.ts
+  s_9f6bd734808437::t_9e750fc9cc1661 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "66f521535068cc67d41ebbe970c1b38e37901754",
+  "prompts": {},
+  "sessions": {
+    "s_9f6bd734808437": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23317eca-12ee-485a-8b1e-c9cd58b4d3c4",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
