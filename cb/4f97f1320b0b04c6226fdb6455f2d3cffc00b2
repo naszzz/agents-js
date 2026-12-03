@@ -1,0 +1,21 @@
+plugins/rime/src/realtime/realtime_model.test.ts
+  s_9f6bd734808437::t_33894d1ad08666 507-533
+plugins/rime/src/realtime/realtime_model.ts
+  s_9f6bd734808437::t_81d33f1f8f46fd 1174-1176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cb4f97f1320b0b04c6226fdb6455f2d3cffc00b2",
+  "prompts": {},
+  "sessions": {
+    "s_9f6bd734808437": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23317eca-12ee-485a-8b1e-c9cd58b4d3c4",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
